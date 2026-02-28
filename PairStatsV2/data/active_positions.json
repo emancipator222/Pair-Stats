@@ -1,0 +1,12 @@
+[
+  {
+    "id": "59901edc-8366-41d6-8e44-2ca34445e95f",
+    "a": "WIF",
+    "b": "kBONK",
+    "direction": "LONG_A_SHORT_B",
+    "opened_at": "2026-02-28T14:54:16+00:00",
+    "entry_z": 2.0,
+    "notes": "Importado de Sinais Ativos - LONG A / SHORT B",
+    "enabled": true
+  }
+]
